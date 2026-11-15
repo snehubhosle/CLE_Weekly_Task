@@ -57,7 +57,7 @@ Through this internship, I aim to develop practical knowledge and strengthen my 
 | Organization | Celebal Technologies |
 | Internship Domain | Data Engineering |
 | Duration | 8 Weeks |
-| Internship Period | 15 June 2026 – 15 August 2026 |
+
 
 ## Repository Objective
 
