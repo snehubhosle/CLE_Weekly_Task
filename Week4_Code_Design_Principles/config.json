@@ -1,0 +1,5 @@
+{
+    "tax_percent": 5,
+    "discount_percent": 10,
+    "discount_limit": 1000
+}
