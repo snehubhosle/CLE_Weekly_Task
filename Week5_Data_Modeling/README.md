@@ -41,7 +41,6 @@ is organised and analysed.
 
 -   MySQL
 -   MySQL Workbench
--   draw.io (Star Schema diagram)
 
 ## Key Learning Outcomes
 
